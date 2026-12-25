@@ -52,7 +52,7 @@
 - **On screen:** ovi, car
 - **Action:** ovi: point_finger 97-144, stretch 145-192; car: idle_bounce 97-120, bounce 121-192
 - **Direction:** Ovi sings bar 3 and shows ONE finger on 'One big beep' (frames 121-144). Car sings bar 4 and bounces Ovi awake.
-- **Camera:** full framing, 35 mm, from (0.05, -2.9, 0.85) to (0.1, -2.82, 0.82), distance 2.9 to 2.8 m
+- **Camera:** full framing, 40 mm, from (0.05, -2.9, 0.85) to (0.1, -2.82, 0.82), distance 2.9 to 2.8 m
 - **Mood and light:** Morning light getting brighter.
 - **Transition out:** Cut
 - **Subtitle:** 4-6 s: Beep beep, blue car! One big beep! / 6-8 s: Wake up, Ovi! No more sleep!
@@ -76,7 +76,7 @@
 - **On screen:** ovi, car
 - **Action:** ovi: idle_bounce 289-336, run_fast_slow 337-384; car: idle_bounce 289-336, rev_fast_slow 337-384
 - **Direction:** Chorus 1: cast of two, straight-on push-in. Fast for the first half of bar 8 (337-360), slow for the second (361-384).
-- **Camera:** full framing, 35 mm, from (0, -3.7, 1) to (0, -3.3, 0.95), distance 3.7 to 3.3 m
+- **Camera:** full framing, 42 mm, from (0, -3.7, 1) to (0, -3.3, 0.95), distance 3.7 to 3.3 m
 - **Mood and light:** Bright and playful, full bedroom colour.
 - **Transition out:** Cut
 - **Subtitle:** 12-14 s: Beep beep, Ovi! Go go go! / 14-16 s: Fast fast fast, then slow slow slow!
@@ -88,7 +88,7 @@
 - **On screen:** ovi, car
 - **Action:** ovi: hey_punch 385-432, arms_wide_dance 433-480; car: bounce 385-432, spin 433-480
 - **Direction:** Chorus 1, second half: lower and closer, small drift to the right. Last frames cue the transition to the garden.
-- **Camera:** full framing, 40 mm, from (-0.55, -3.2, 0.75) to (-0.3, -3.2, 0.75), distance 3.3 to 3.2 m
+- **Camera:** full framing, 44 mm, from (-0.55, -3.2, 0.75) to (-0.3, -3.2, 0.75), distance 3.3 to 3.2 m
 - **Mood and light:** Brightest bedroom look, warm rim light.
 - **Transition out:** Round iris wipe or cloud wipe to the garden, 12 frames, centred on the cut
 - **Subtitle:** 16-18 s: Beep beep, Ovi! Hey hey hey! / 18-20 s: Everybody, play play play!
@@ -100,7 +100,7 @@
 - **On screen:** ovi, car, duck
 - **Action:** ovi: wave 481-528; car: idle_bounce 481-528; duck: enter 481-516, idle_bounce 517-528
 - **Direction:** Garden establishing. Duck waddles in from screen left and is on its mark by frame 516. Ovi sings and waves on 'Yoo hoo'.
-- **Camera:** full framing, 35 mm, from (0, -3.9, 1.1) to (-0.1, -3.6, 1), distance 3.9 to 3.6 m
+- **Camera:** full framing, 42 mm, from (0, -3.9, 1.1) to (-0.1, -3.6, 1), distance 3.9 to 3.6 m
 - **Mood and light:** Open blue sky, warm mid-morning sun from screen right, no sun character yet.
 - **Transition out:** Cut
 - **Subtitle:** 20-22 s: Quack quack, yellow duck! Yoo hoo!
@@ -124,7 +124,7 @@
 - **On screen:** ovi, car, duck
 - **Action:** ovi: jump 577-624, bump_sit 625-672; car: bounce 577-672; duck: jump 577-624, bump_sit 625-672
 - **Direction:** Ovi sings bar 13, all sing bar 14. Show TWO fingers at the start of bar 13 if the jump action allows. Jumps land on beats 2, 3, 4 (589, 601, 613). Camera tilts down slightly for the sit.
-- **Camera:** full framing, 35 mm, from (0.1, -3.7, 0.9) to (0.05, -3.6, 0.8), distance 3.7 to 3.6 m
+- **Camera:** full framing, 44 mm, from (0.1, -3.7, 0.9) to (0.05, -3.6, 0.8), distance 3.7 to 3.6 m
 - **Mood and light:** Clear and sunny.
 - **Transition out:** Cut
 - **Subtitle:** 24-26 s: Two feet jump now, jump jump jump! / 26-28 s: On our bottoms, bump bump bump!
@@ -136,7 +136,7 @@
 - **On screen:** ovi, car, duck
 - **Action:** ovi: idle_bounce 673-720, run_fast_slow 721-768; car: idle_bounce 673-720, rev_fast_slow 721-768; duck: idle_bounce 673-720, flap 721-768
 - **Direction:** Chorus 2: cast of three, low camera trucking left to right. Fast 721-744, slow 745-768.
-- **Camera:** full framing, 35 mm, from (-0.7, -3.9, 0.7) to (0.3, -3.9, 0.7), distance 4.0 to 3.9 m
+- **Camera:** full framing, 43 mm, from (-0.7, -3.9, 0.7) to (0.3, -3.9, 0.7), distance 4.0 to 3.9 m
 - **Mood and light:** Sunny, clouds drifting.
 - **Transition out:** Cut
 - **Subtitle:** 28-30 s: Beep beep, Ovi! Go go go! / 30-32 s: Fast fast fast, then slow slow slow!
@@ -148,7 +148,7 @@
 - **On screen:** ovi, car, duck
 - **Action:** ovi: hey_punch 769-816, arms_wide_dance 817-864; car: bounce 769-816, spin 817-864; duck: jump 769-816, spin 817-864
 - **Direction:** Chorus 2, second half: three-quarter angle from screen right, gentle push-in.
-- **Camera:** full framing, 40 mm, from (0.6, -3.7, 0.85) to (0.35, -3.5, 0.8), distance 3.7 to 3.5 m
+- **Camera:** full framing, 43 mm, from (0.6, -3.7, 0.85) to (0.35, -3.5, 0.8), distance 3.7 to 3.5 m
 - **Mood and light:** Sunny, a few petals in the air.
 - **Transition out:** Cut, or a 6-frame soft dissolve
 - **Subtitle:** 32-34 s: Beep beep, Ovi! Hey hey hey! / 34-36 s: Everybody, play play play!
@@ -160,7 +160,7 @@
 - **On screen:** ovi, bunny, sun
 - **Action:** ovi: wave 865-912, arms_wide_dance 913-960; bunny: enter 865-900, jump 901-960; sun: rise 865-948, idle_bounce 949-960
 - **Direction:** Ovi sings. Bunny bounces in from screen left, on its mark by frame 900. Ease the sun so only its top edge shows before frame 913, then it clears the hill on 'Sun is up'.
-- **Camera:** full framing, 30 mm, from (-0.1, -3.3, 0.75) to (0, -3.7, 0.75), distance 3.3 to 3.7 m
+- **Camera:** full framing, 34 mm, from (-0.1, -3.3, 0.75) to (0, -3.7, 0.75), distance 3.3 to 3.7 m
 - **Mood and light:** Begins a little cooler, then warms as the sun character clears the hill.
 - **Transition out:** Cut
 - **Subtitle:** 36-38 s: Boing boing, bunny, soft and white! / 38-40 s: Sun is up and shining bright!
@@ -172,7 +172,7 @@
 - **On screen:** ovi, bunny, sun
 - **Action:** ovi: spin 961-1008; bunny: spin 961-1008; sun: idle_bounce 961-1008
 - **Direction:** Ovi sings. Three turns, 16 frames each, ending face-on at frame 1008. Show THREE fingers at the start if the spin action allows.
-- **Camera:** full framing, 35 mm, from (-0.4, -3.5, 0.9) to (-0.4, -3.3, 0.9), distance 3.5 to 3.3 m
+- **Camera:** full framing, 38 mm, from (-0.4, -3.5, 0.9) to (-0.4, -3.3, 0.9), distance 3.5 to 3.3 m
 - **Mood and light:** Golden and warm.
 - **Transition out:** Cut on the face-on end of the spin
 - **Subtitle:** 40-42 s: Three times round now, spin spin spin!
@@ -208,7 +208,7 @@
 - **On screen:** ovi, car, duck, bunny, sun
 - **Action:** ovi: idle_bounce 1153-1200, run_fast_slow 1201-1248; car: idle_bounce 1153-1200, rev_fast_slow 1201-1248; duck: idle_bounce 1153-1200, flap 1201-1248; bunny: idle_bounce 1153-1200, jump 1201-1248; sun: idle_bounce 1153-1248
 - **Direction:** Final chorus: whole cast, widest frame, slow rise and pull-back to show the rainbow. Fast 1201-1224, slow 1225-1248.
-- **Camera:** full framing, 30 mm, from (-0.15, -3.7, 1) to (-0.15, -4.1, 1.15), distance 3.7 to 4.1 m
+- **Camera:** full framing, 36 mm, from (-0.15, -3.7, 1) to (-0.15, -4.1, 1.15), distance 3.7 to 4.1 m
 - **Mood and light:** Most colourful frame of the film, sunny.
 - **Transition out:** Cut
 - **Subtitle:** 48-50 s: Beep beep, Ovi! Go go go! / 50-52 s: Fast fast fast, then slow slow slow!
@@ -220,7 +220,7 @@
 - **On screen:** ovi, car, duck, bunny, sun
 - **Action:** ovi: hey_punch 1249-1296, arms_wide_dance 1297-1344; car: bounce 1249-1296, spin 1297-1344; duck: jump 1249-1296, spin 1297-1344; bunny: jump 1249-1296, spin 1297-1344; sun: idle_bounce 1249-1344
 - **Direction:** Final chorus, second half: closer and lower, drift from screen left towards centre. Balloons float up behind the cast.
-- **Camera:** full framing, 35 mm, from (-0.8, -3.8, 0.75) to (-0.35, -3.8, 0.75), distance 3.9 to 3.8 m
+- **Camera:** full framing, 38 mm, from (-0.8, -3.8, 0.75) to (-0.35, -3.8, 0.75), distance 3.9 to 3.8 m
 - **Mood and light:** Sunny, balloons rising.
 - **Transition out:** Cut
 - **Subtitle:** 52-54 s: Beep beep, Ovi! Hey hey hey! / 54-56 s: Everybody, play play play!
@@ -232,7 +232,7 @@
 - **On screen:** ovi, car, duck, bunny, sun
 - **Action:** ovi: wave_both 1345-1440; car: idle_bounce 1345-1392, bounce 1393-1440; duck: wave 1345-1392, flap 1393-1440; bunny: wave 1345-1440; sun: idle_bounce 1345-1440
 - **Direction:** Ovi sings bar 29, all sing bar 30. Slow pull-back. Settle into the final smiling pose for frames 1429-1440.
-- **Camera:** full framing, 35 mm, from (-0.15, -3.6, 0.95) to (-0.15, -4.1, 1.05), distance 3.6 to 4.1 m
+- **Camera:** full framing, 39 mm, from (-0.15, -3.6, 0.95) to (-0.15, -4.1, 1.05), distance 3.6 to 4.1 m
 - **Mood and light:** Warm late glow, slightly softer contrast.
 - **Transition out:** Hold, then 12-frame fade to warm cream within the last frames if wanted
 - **Subtitle:** 56-58 s: Wave your hands now, wave bye bye! / 58-60 s: Beep beep, quack quack! Bye bye bye!
