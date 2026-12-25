@@ -1,0 +1,1611 @@
+[
+ {
+  "id": "S01",
+  "start": 1,
+  "end": 48,
+  "set": "bedroom",
+  "lyric_bars": [
+   1
+  ],
+  "framing": "full",
+  "camera": {
+   "lens": 35,
+   "from": [
+    0,
+    -3.1,
+    0.8
+   ],
+   "to": [
+    0.1,
+    -2.6,
+    0.7
+   ],
+   "look_from": [
+    0.1,
+    0,
+    0.55
+   ],
+   "look_to": [
+    0.2,
+    0,
+    0.42
+   ]
+  },
+  "cast": {
+   "car": {
+    "pos": [
+     0.3,
+     0,
+     0
+    ],
+    "rot_z_deg": -20,
+    "actions": [
+     {
+      "name": "roll_in",
+      "start": 1,
+      "end": 30
+     },
+     {
+      "name": "bounce",
+      "start": 31,
+      "end": 48
+     }
+    ]
+   }
+  },
+  "props": [
+   "bed",
+   "window",
+   "rug",
+   "toy_blocks",
+   "shelf"
+  ],
+  "notes": "Establishing. Car rolls in from screen right and stops by frame 30, blinks on 'hello'. Car sings."
+ },
+ {
+  "id": "S02",
+  "start": 49,
+  "end": 96,
+  "set": "bedroom",
+  "lyric_bars": [
+   2
+  ],
+  "framing": "medium_close",
+  "camera": {
+   "lens": 50,
+   "from": [
+    -0.1,
+    -2.6,
+    0.85
+   ],
+   "to": [
+    -0.1,
+    -2.4,
+    0.85
+   ],
+   "look_from": [
+    -0.1,
+    0,
+    0.72
+   ],
+   "look_to": [
+    -0.1,
+    0,
+    0.72
+   ]
+  },
+  "cast": {
+   "ovi": {
+    "pos": [
+     -0.1,
+     0,
+     0
+    ],
+    "rot_z_deg": 0,
+    "actions": [
+     {
+      "name": "wave",
+      "start": 49,
+      "end": 96
+     }
+    ]
+   }
+  },
+  "props": [
+   "bed",
+   "window"
+  ],
+  "notes": "First sight of Ovi. Ovi sings to camera. Eyes to lens, brows up on 'Ovi'."
+ },
+ {
+  "id": "S03",
+  "start": 97,
+  "end": 192,
+  "set": "bedroom",
+  "lyric_bars": [
+   3,
+   4
+  ],
+  "framing": "full",
+  "camera": {
+   "lens": 35,
+   "from": [
+    0.05,
+    -2.9,
+    0.85
+   ],
+   "to": [
+    0.1,
+    -2.82,
+    0.82
+   ],
+   "look_from": [
+    0.05,
+    0,
+    0.55
+   ],
+   "look_to": [
+    0.08,
+    0,
+    0.55
+   ]
+  },
+  "cast": {
+   "ovi": {
+    "pos": [
+     -0.5,
+     0,
+     0
+    ],
+    "rot_z_deg": 15,
+    "actions": [
+     {
+      "name": "point_finger",
+      "start": 97,
+      "end": 144
+     },
+     {
+      "name": "stretch",
+      "start": 145,
+      "end": 192
+     }
+    ]
+   },
+   "car": {
+    "pos": [
+     0.65,
+     -0.1,
+     0
+    ],
+    "rot_z_deg": -25,
+    "actions": [
+     {
+      "name": "idle_bounce",
+      "start": 97,
+      "end": 120
+     },
+     {
+      "name": "bounce",
+      "start": 121,
+      "end": 192
+     }
+    ]
+   }
+  },
+  "props": [
+   "bed",
+   "window",
+   "rug",
+   "toy_blocks",
+   "shelf"
+  ],
+  "notes": "Ovi sings bar 3 and shows ONE finger on 'One big beep' (frames 121-144). Car sings bar 4 and bounces Ovi awake."
+ },
+ {
+  "id": "S04",
+  "start": 193,
+  "end": 288,
+  "set": "bedroom",
+  "lyric_bars": [
+   5,
+   6
+  ],
+  "framing": "medium_close",
+  "camera": {
+   "lens": 50,
+   "from": [
+    0.15,
+    -2.95,
+    0.8
+   ],
+   "to": [
+    0.05,
+    -2.75,
+    0.82
+   ],
+   "look_from": [
+    0,
+    0,
+    0.7
+   ],
+   "look_to": [
+    0,
+    0,
+    0.72
+   ]
+  },
+  "cast": {
+   "ovi": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot_z_deg": 0,
+    "actions": [
+     {
+      "name": "clap",
+      "start": 193,
+      "end": 240
+     },
+     {
+      "name": "shake_head",
+      "start": 241,
+      "end": 288
+     }
+    ]
+   }
+  },
+  "props": [
+   "window",
+   "shelf"
+  ],
+  "notes": "Ovi sings. Claps on beats 2, 3, 4 of bar 5 (frames 205, 217, 229)."
+ },
+ {
+  "id": "S05",
+  "start": 289,
+  "end": 384,
+  "set": "bedroom",
+  "lyric_bars": [
+   7,
+   8
+  ],
+  "framing": "full",
+  "camera": {
+   "lens": 35,
+   "from": [
+    0,
+    -3.7,
+    1.0
+   ],
+   "to": [
+    0,
+    -3.3,
+    0.95
+   ],
+   "look_from": [
+    0.1,
+    0,
+    0.6
+   ],
+   "look_to": [
+    0.1,
+    0,
+    0.6
+   ]
+  },
+  "cast": {
+   "ovi": {
+    "pos": [
+     -0.45,
+     0,
+     0
+    ],
+    "rot_z_deg": 0,
+    "actions": [
+     {
+      "name": "idle_bounce",
+      "start": 289,
+      "end": 336
+     },
+     {
+      "name": "run_fast_slow",
+      "start": 337,
+      "end": 384
+     }
+    ]
+   },
+   "car": {
+    "pos": [
+     0.75,
+     0,
+     0
+    ],
+    "rot_z_deg": -20,
+    "actions": [
+     {
+      "name": "idle_bounce",
+      "start": 289,
+      "end": 336
+     },
+     {
+      "name": "rev_fast_slow",
+      "start": 337,
+      "end": 384
+     }
+    ]
+   }
+  },
+  "props": [
+   "bed",
+   "window",
+   "rug",
+   "toy_blocks",
+   "shelf"
+  ],
+  "notes": "Chorus 1: cast of two, straight-on push-in. Fast for the first half of bar 8 (337-360), slow for the second (361-384)."
+ },
+ {
+  "id": "S06",
+  "start": 385,
+  "end": 480,
+  "set": "bedroom",
+  "lyric_bars": [
+   9,
+   10
+  ],
+  "framing": "full",
+  "camera": {
+   "lens": 40,
+   "from": [
+    -0.55,
+    -3.2,
+    0.75
+   ],
+   "to": [
+    -0.3,
+    -3.2,
+    0.75
+   ],
+   "look_from": [
+    0.1,
+    0,
+    0.62
+   ],
+   "look_to": [
+    0.1,
+    0,
+    0.62
+   ]
+  },
+  "cast": {
+   "ovi": {
+    "pos": [
+     -0.45,
+     -0.05,
+     0
+    ],
+    "rot_z_deg": 0,
+    "actions": [
+     {
+      "name": "hey_punch",
+      "start": 385,
+      "end": 432
+     },
+     {
+      "name": "arms_wide_dance",
+      "start": 433,
+      "end": 480
+     }
+    ]
+   },
+   "car": {
+    "pos": [
+     0.75,
+     0.1,
+     0
+    ],
+    "rot_z_deg": -25,
+    "actions": [
+     {
+      "name": "bounce",
+      "start": 385,
+      "end": 432
+     },
+     {
+      "name": "spin",
+      "start": 433,
+      "end": 480
+     }
+    ]
+   }
+  },
+  "props": [
+   "bed",
+   "window",
+   "rug",
+   "toy_blocks",
+   "shelf"
+  ],
+  "notes": "Chorus 1, second half: lower and closer, small drift to the right. Last frames cue the transition to the garden."
+ },
+ {
+  "id": "S07",
+  "start": 481,
+  "end": 528,
+  "set": "garden",
+  "lyric_bars": [
+   11
+  ],
+  "framing": "full",
+  "camera": {
+   "lens": 35,
+   "from": [
+    0,
+    -3.9,
+    1.1
+   ],
+   "to": [
+    -0.1,
+    -3.6,
+    1.0
+   ],
+   "look_from": [
+    0,
+    0,
+    0.62
+   ],
+   "look_to": [
+    -0.05,
+    0,
+    0.58
+   ]
+  },
+  "cast": {
+   "ovi": {
+    "pos": [
+     0,
+     0.1,
+     0
+    ],
+    "rot_z_deg": -15,
+    "actions": [
+     {
+      "name": "wave",
+      "start": 481,
+      "end": 528
+     }
+    ]
+   },
+   "car": {
+    "pos": [
+     1.05,
+     0.2,
+     0
+    ],
+    "rot_z_deg": -20,
+    "actions": [
+     {
+      "name": "idle_bounce",
+      "start": 481,
+      "end": 528
+     }
+    ]
+   },
+   "duck": {
+    "pos": [
+     -0.95,
+     -0.2,
+     0
+    ],
+    "rot_z_deg": 20,
+    "actions": [
+     {
+      "name": "enter",
+      "start": 481,
+      "end": 516
+     },
+     {
+      "name": "idle_bounce",
+      "start": 517,
+      "end": 528
+     }
+    ]
+   }
+  },
+  "props": [
+   "flowers",
+   "round_trees",
+   "picket_fence",
+   "path",
+   "clouds"
+  ],
+  "notes": "Garden establishing. Duck waddles in from screen left and is on its mark by frame 516. Ovi sings and waves on 'Yoo hoo'."
+ },
+ {
+  "id": "S08",
+  "start": 529,
+  "end": 576,
+  "set": "garden",
+  "lyric_bars": [
+   12
+  ],
+  "framing": "close",
+  "camera": {
+   "lens": 50,
+   "from": [
+    -0.85,
+    -1.95,
+    0.4
+   ],
+   "to": [
+    -0.9,
+    -1.8,
+    0.38
+   ],
+   "look_from": [
+    -0.95,
+    -0.2,
+    0.2
+   ],
+   "look_to": [
+    -0.95,
+    -0.2,
+    0.2
+   ]
+  },
+  "cast": {
+   "duck": {
+    "pos": [
+     -0.95,
+     -0.2,
+     0
+    ],
+    "rot_z_deg": 10,
+    "actions": [
+     {
+      "name": "idle_bounce",
+      "start": 529,
+      "end": 552
+     },
+     {
+      "name": "flap",
+      "start": 553,
+      "end": 576
+     }
+    ]
+   }
+  },
+  "props": [
+   "flowers",
+   "picket_fence"
+  ],
+  "notes": "Duck sings. Tilt of the head on 'please' to sell the manners cue. Ovi and the car are just out of frame."
+ },
+ {
+  "id": "S09",
+  "start": 577,
+  "end": 672,
+  "set": "garden",
+  "lyric_bars": [
+   13,
+   14
+  ],
+  "framing": "full",
+  "camera": {
+   "lens": 35,
+   "from": [
+    0.1,
+    -3.7,
+    0.9
+   ],
+   "to": [
+    0.05,
+    -3.6,
+    0.8
+   ],
+   "look_from": [
+    0.05,
+    0,
+    0.6
+   ],
+   "look_to": [
+    0.05,
+    0,
+    0.5
+   ]
+  },
+  "cast": {
+   "ovi": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot_z_deg": 0,
+    "actions": [
+     {
+      "name": "jump",
+      "start": 577,
+      "end": 624
+     },
+     {
+      "name": "bump_sit",
+      "start": 625,
+      "end": 672
+     }
+    ]
+   },
+   "car": {
+    "pos": [
+     1.05,
+     0.15,
+     0
+    ],
+    "rot_z_deg": -20,
+    "actions": [
+     {
+      "name": "bounce",
+      "start": 577,
+      "end": 672
+     }
+    ]
+   },
+   "duck": {
+    "pos": [
+     -0.9,
+     -0.1,
+     0
+    ],
+    "rot_z_deg": 10,
+    "actions": [
+     {
+      "name": "jump",
+      "start": 577,
+      "end": 624
+     },
+     {
+      "name": "bump_sit",
+      "start": 625,
+      "end": 672
+     }
+    ]
+   }
+  },
+  "props": [
+   "flowers",
+   "round_trees",
+   "picket_fence",
+   "path",
+   "clouds"
+  ],
+  "notes": "Ovi sings bar 13, all sing bar 14. Show TWO fingers at the start of bar 13 if the jump action allows. Jumps land on beats 2, 3, 4 (589, 601, 613). Camera tilts down slightly for the sit."
+ },
+ {
+  "id": "S10",
+  "start": 673,
+  "end": 768,
+  "set": "garden",
+  "lyric_bars": [
+   15,
+   16
+  ],
+  "framing": "full",
+  "camera": {
+   "lens": 35,
+   "from": [
+    -0.7,
+    -3.9,
+    0.7
+   ],
+   "to": [
+    0.3,
+    -3.9,
+    0.7
+   ],
+   "look_from": [
+    0,
+    0,
+    0.62
+   ],
+   "look_to": [
+    0.1,
+    0,
+    0.62
+   ]
+  },
+  "cast": {
+   "ovi": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot_z_deg": 0,
+    "actions": [
+     {
+      "name": "idle_bounce",
+      "start": 673,
+      "end": 720
+     },
+     {
+      "name": "run_fast_slow",
+      "start": 721,
+      "end": 768
+     }
+    ]
+   },
+   "car": {
+    "pos": [
+     1.1,
+     0,
+     0
+    ],
+    "rot_z_deg": -20,
+    "actions": [
+     {
+      "name": "idle_bounce",
+      "start": 673,
+      "end": 720
+     },
+     {
+      "name": "rev_fast_slow",
+      "start": 721,
+      "end": 768
+     }
+    ]
+   },
+   "duck": {
+    "pos": [
+     -0.95,
+     -0.05,
+     0
+    ],
+    "rot_z_deg": 10,
+    "actions": [
+     {
+      "name": "idle_bounce",
+      "start": 673,
+      "end": 720
+     },
+     {
+      "name": "flap",
+      "start": 721,
+      "end": 768
+     }
+    ]
+   }
+  },
+  "props": [
+   "flowers",
+   "round_trees",
+   "picket_fence",
+   "path",
+   "clouds"
+  ],
+  "notes": "Chorus 2: cast of three, low camera trucking left to right. Fast 721-744, slow 745-768."
+ },
+ {
+  "id": "S11",
+  "start": 769,
+  "end": 864,
+  "set": "garden",
+  "lyric_bars": [
+   17,
+   18
+  ],
+  "framing": "full",
+  "camera": {
+   "lens": 40,
+   "from": [
+    0.6,
+    -3.7,
+    0.85
+   ],
+   "to": [
+    0.35,
+    -3.5,
+    0.8
+   ],
+   "look_from": [
+    0.05,
+    0,
+    0.62
+   ],
+   "look_to": [
+    0.05,
+    0,
+    0.62
+   ]
+  },
+  "cast": {
+   "ovi": {
+    "pos": [
+     0,
+     -0.05,
+     0
+    ],
+    "rot_z_deg": 5,
+    "actions": [
+     {
+      "name": "hey_punch",
+      "start": 769,
+      "end": 816
+     },
+     {
+      "name": "arms_wide_dance",
+      "start": 817,
+      "end": 864
+     }
+    ]
+   },
+   "car": {
+    "pos": [
+     1.0,
+     0.2,
+     0
+    ],
+    "rot_z_deg": -10,
+    "actions": [
+     {
+      "name": "bounce",
+      "start": 769,
+      "end": 816
+     },
+     {
+      "name": "spin",
+      "start": 817,
+      "end": 864
+     }
+    ]
+   },
+   "duck": {
+    "pos": [
+     -0.9,
+     -0.1,
+     0
+    ],
+    "rot_z_deg": 20,
+    "actions": [
+     {
+      "name": "jump",
+      "start": 769,
+      "end": 816
+     },
+     {
+      "name": "spin",
+      "start": 817,
+      "end": 864
+     }
+    ]
+   }
+  },
+  "props": [
+   "flowers",
+   "round_trees",
+   "picket_fence",
+   "path",
+   "clouds"
+  ],
+  "notes": "Chorus 2, second half: three-quarter angle from screen right, gentle push-in."
+ },
+ {
+  "id": "S12",
+  "start": 865,
+  "end": 960,
+  "set": "garden",
+  "lyric_bars": [
+   19,
+   20
+  ],
+  "framing": "full",
+  "camera": {
+   "lens": 30,
+   "from": [
+    -0.1,
+    -3.3,
+    0.75
+   ],
+   "to": [
+    0,
+    -3.7,
+    0.75
+   ],
+   "look_from": [
+    -0.1,
+    0,
+    0.72
+   ],
+   "look_to": [
+    0,
+    0,
+    0.85
+   ]
+  },
+  "cast": {
+   "ovi": {
+    "pos": [
+     -0.1,
+     0,
+     0
+    ],
+    "rot_z_deg": -15,
+    "actions": [
+     {
+      "name": "wave",
+      "start": 865,
+      "end": 912
+     },
+     {
+      "name": "arms_wide_dance",
+      "start": 913,
+      "end": 960
+     }
+    ]
+   },
+   "bunny": {
+    "pos": [
+     -1.05,
+     -0.05,
+     0
+    ],
+    "rot_z_deg": 15,
+    "actions": [
+     {
+      "name": "enter",
+      "start": 865,
+      "end": 900
+     },
+     {
+      "name": "jump",
+      "start": 901,
+      "end": 960
+     }
+    ]
+   },
+   "sun": {
+    "pos": [
+     3.0,
+     8,
+     3.0
+    ],
+    "rot_z_deg": 0,
+    "actions": [
+     {
+      "name": "rise",
+      "start": 865,
+      "end": 948
+     },
+     {
+      "name": "idle_bounce",
+      "start": 949,
+      "end": 960
+     }
+    ]
+   }
+  },
+  "props": [
+   "flowers",
+   "round_trees",
+   "picket_fence",
+   "path",
+   "clouds"
+  ],
+  "notes": "Ovi sings. Bunny bounces in from screen left, on its mark by frame 900. Ease the sun so only its top edge shows before frame 913, then it clears the hill on 'Sun is up'."
+ },
+ {
+  "id": "S13",
+  "start": 961,
+  "end": 1008,
+  "set": "garden",
+  "lyric_bars": [
+   21
+  ],
+  "framing": "full",
+  "camera": {
+   "lens": 35,
+   "from": [
+    -0.4,
+    -3.5,
+    0.9
+   ],
+   "to": [
+    -0.4,
+    -3.3,
+    0.9
+   ],
+   "look_from": [
+    -0.4,
+    0,
+    0.68
+   ],
+   "look_to": [
+    -0.4,
+    0,
+    0.66
+   ]
+  },
+  "cast": {
+   "ovi": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot_z_deg": 0,
+    "actions": [
+     {
+      "name": "spin",
+      "start": 961,
+      "end": 1008
+     }
+    ]
+   },
+   "bunny": {
+    "pos": [
+     -1.05,
+     0,
+     0
+    ],
+    "rot_z_deg": 0,
+    "actions": [
+     {
+      "name": "spin",
+      "start": 961,
+      "end": 1008
+     }
+    ]
+   },
+   "sun": {
+    "pos": [
+     3.4,
+     8,
+     2.3
+    ],
+    "rot_z_deg": 0,
+    "actions": [
+     {
+      "name": "idle_bounce",
+      "start": 961,
+      "end": 1008
+     }
+    ]
+   }
+  },
+  "props": [
+   "flowers",
+   "round_trees",
+   "picket_fence",
+   "path",
+   "clouds"
+  ],
+  "notes": "Ovi sings. Three turns, 16 frames each, ending face-on at frame 1008. Show THREE fingers at the start if the spin action allows."
+ },
+ {
+  "id": "S14",
+  "start": 1009,
+  "end": 1056,
+  "set": "garden",
+  "lyric_bars": [
+   22
+  ],
+  "framing": "close",
+  "camera": {
+   "lens": 65,
+   "from": [
+    0,
+    -2.7,
+    0.8
+   ],
+   "to": [
+    0,
+    -2.45,
+    0.8
+   ],
+   "look_from": [
+    0,
+    0,
+    0.73
+   ],
+   "look_to": [
+    0,
+    0,
+    0.73
+   ]
+  },
+  "cast": {
+   "ovi": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot_z_deg": 0,
+    "actions": [
+     {
+      "name": "idle_bounce",
+      "start": 1009,
+      "end": 1056
+     }
+    ]
+   }
+  },
+  "props": [
+   "flowers",
+   "clouds"
+  ],
+  "notes": "Close-up of the biggest smile in the film. Small dizzy sway, then hold the grin from frame 1045. Ovi's mouth sings the 'all' line."
+ },
+ {
+  "id": "S15",
+  "start": 1057,
+  "end": 1152,
+  "set": "playground",
+  "lyric_bars": [
+   23,
+   24
+  ],
+  "framing": "medium_close",
+  "camera": {
+   "lens": 45,
+   "from": [
+    0,
+    -2.65,
+    0.82
+   ],
+   "to": [
+    0,
+    -3.35,
+    0.88
+   ],
+   "look_from": [
+    0,
+    0,
+    0.7
+   ],
+   "look_to": [
+    0,
+    0,
+    0.74
+   ]
+  },
+  "cast": {
+   "ovi": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot_z_deg": 0,
+    "actions": [
+     {
+      "name": "count_123",
+      "start": 1057,
+      "end": 1104
+     },
+     {
+      "name": "clap_jump_spin",
+      "start": 1105,
+      "end": 1152
+     }
+    ]
+   }
+  },
+  "props": [
+   "slide",
+   "balls",
+   "balloons",
+   "rainbow",
+   "clouds"
+  ],
+  "notes": "Ovi's mouth sings both bars. Fingers 1-2-3 on frames 1057, 1063, 1069 and again 1081, 1087, 1093. Starts medium-close for the count, then a slow pull-back gives room for the jump."
+ },
+ {
+  "id": "S16",
+  "start": 1153,
+  "end": 1248,
+  "set": "playground",
+  "lyric_bars": [
+   25,
+   26
+  ],
+  "framing": "full",
+  "camera": {
+   "lens": 30,
+   "from": [
+    -0.15,
+    -3.7,
+    1.0
+   ],
+   "to": [
+    -0.15,
+    -4.1,
+    1.15
+   ],
+   "look_from": [
+    -0.15,
+    0,
+    0.75
+   ],
+   "look_to": [
+    -0.15,
+    0,
+    0.75
+   ]
+  },
+  "cast": {
+   "ovi": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot_z_deg": 0,
+    "actions": [
+     {
+      "name": "idle_bounce",
+      "start": 1153,
+      "end": 1200
+     },
+     {
+      "name": "run_fast_slow",
+      "start": 1201,
+      "end": 1248
+     }
+    ]
+   },
+   "car": {
+    "pos": [
+     1.1,
+     0,
+     0
+    ],
+    "rot_z_deg": -20,
+    "actions": [
+     {
+      "name": "idle_bounce",
+      "start": 1153,
+      "end": 1200
+     },
+     {
+      "name": "rev_fast_slow",
+      "start": 1201,
+      "end": 1248
+     }
+    ]
+   },
+   "duck": {
+    "pos": [
+     -0.9,
+     -0.3,
+     0
+    ],
+    "rot_z_deg": 10,
+    "actions": [
+     {
+      "name": "idle_bounce",
+      "start": 1153,
+      "end": 1200
+     },
+     {
+      "name": "flap",
+      "start": 1201,
+      "end": 1248
+     }
+    ]
+   },
+   "bunny": {
+    "pos": [
+     -1.5,
+     0.2,
+     0
+    ],
+    "rot_z_deg": 15,
+    "actions": [
+     {
+      "name": "idle_bounce",
+      "start": 1153,
+      "end": 1200
+     },
+     {
+      "name": "jump",
+      "start": 1201,
+      "end": 1248
+     }
+    ]
+   },
+   "sun": {
+    "pos": [
+     3.6,
+     8,
+     2.9
+    ],
+    "rot_z_deg": 0,
+    "actions": [
+     {
+      "name": "idle_bounce",
+      "start": 1153,
+      "end": 1248
+     }
+    ]
+   }
+  },
+  "props": [
+   "slide",
+   "balls",
+   "balloons",
+   "rainbow",
+   "clouds"
+  ],
+  "notes": "Final chorus: whole cast, widest frame, slow rise and pull-back to show the rainbow. Fast 1201-1224, slow 1225-1248."
+ },
+ {
+  "id": "S17",
+  "start": 1249,
+  "end": 1344,
+  "set": "playground",
+  "lyric_bars": [
+   27,
+   28
+  ],
+  "framing": "full",
+  "camera": {
+   "lens": 35,
+   "from": [
+    -0.8,
+    -3.8,
+    0.75
+   ],
+   "to": [
+    -0.35,
+    -3.8,
+    0.75
+   ],
+   "look_from": [
+    -0.15,
+    0,
+    0.7
+   ],
+   "look_to": [
+    -0.15,
+    0,
+    0.7
+   ]
+  },
+  "cast": {
+   "ovi": {
+    "pos": [
+     0,
+     -0.05,
+     0
+    ],
+    "rot_z_deg": 0,
+    "actions": [
+     {
+      "name": "hey_punch",
+      "start": 1249,
+      "end": 1296
+     },
+     {
+      "name": "arms_wide_dance",
+      "start": 1297,
+      "end": 1344
+     }
+    ]
+   },
+   "car": {
+    "pos": [
+     1.1,
+     0.1,
+     0
+    ],
+    "rot_z_deg": -25,
+    "actions": [
+     {
+      "name": "bounce",
+      "start": 1249,
+      "end": 1296
+     },
+     {
+      "name": "spin",
+      "start": 1297,
+      "end": 1344
+     }
+    ]
+   },
+   "duck": {
+    "pos": [
+     -0.85,
+     -0.3,
+     0
+    ],
+    "rot_z_deg": 0,
+    "actions": [
+     {
+      "name": "jump",
+      "start": 1249,
+      "end": 1296
+     },
+     {
+      "name": "spin",
+      "start": 1297,
+      "end": 1344
+     }
+    ]
+   },
+   "bunny": {
+    "pos": [
+     -1.45,
+     0.15,
+     0
+    ],
+    "rot_z_deg": 10,
+    "actions": [
+     {
+      "name": "jump",
+      "start": 1249,
+      "end": 1296
+     },
+     {
+      "name": "spin",
+      "start": 1297,
+      "end": 1344
+     }
+    ]
+   },
+   "sun": {
+    "pos": [
+     3.2,
+     8,
+     2.6
+    ],
+    "rot_z_deg": 0,
+    "actions": [
+     {
+      "name": "idle_bounce",
+      "start": 1249,
+      "end": 1344
+     }
+    ]
+   }
+  },
+  "props": [
+   "slide",
+   "balls",
+   "balloons",
+   "rainbow",
+   "clouds"
+  ],
+  "notes": "Final chorus, second half: closer and lower, drift from screen left towards centre. Balloons float up behind the cast."
+ },
+ {
+  "id": "S18",
+  "start": 1345,
+  "end": 1440,
+  "set": "playground",
+  "lyric_bars": [
+   29,
+   30
+  ],
+  "framing": "full",
+  "camera": {
+   "lens": 35,
+   "from": [
+    -0.15,
+    -3.6,
+    0.95
+   ],
+   "to": [
+    -0.15,
+    -4.1,
+    1.05
+   ],
+   "look_from": [
+    -0.15,
+    0,
+    0.7
+   ],
+   "look_to": [
+    -0.15,
+    0,
+    0.76
+   ]
+  },
+  "cast": {
+   "ovi": {
+    "pos": [
+     0,
+     -0.1,
+     0
+    ],
+    "rot_z_deg": 0,
+    "actions": [
+     {
+      "name": "wave_both",
+      "start": 1345,
+      "end": 1440
+     }
+    ]
+   },
+   "car": {
+    "pos": [
+     1.1,
+     0,
+     0
+    ],
+    "rot_z_deg": -20,
+    "actions": [
+     {
+      "name": "idle_bounce",
+      "start": 1345,
+      "end": 1392
+     },
+     {
+      "name": "bounce",
+      "start": 1393,
+      "end": 1440
+     }
+    ]
+   },
+   "duck": {
+    "pos": [
+     -0.85,
+     -0.3,
+     0
+    ],
+    "rot_z_deg": 5,
+    "actions": [
+     {
+      "name": "wave",
+      "start": 1345,
+      "end": 1392
+     },
+     {
+      "name": "flap",
+      "start": 1393,
+      "end": 1440
+     }
+    ]
+   },
+   "bunny": {
+    "pos": [
+     -1.45,
+     0.1,
+     0
+    ],
+    "rot_z_deg": 10,
+    "actions": [
+     {
+      "name": "wave",
+      "start": 1345,
+      "end": 1440
+     }
+    ]
+   },
+   "sun": {
+    "pos": [
+     3.4,
+     8,
+     2.5
+    ],
+    "rot_z_deg": 0,
+    "actions": [
+     {
+      "name": "idle_bounce",
+      "start": 1345,
+      "end": 1440
+     }
+    ]
+   }
+  },
+  "props": [
+   "slide",
+   "balls",
+   "balloons",
+   "rainbow",
+   "clouds"
+  ],
+  "notes": "Ovi sings bar 29, all sing bar 30. Slow pull-back. Settle into the final smiling pose for frames 1429-1440."
+ }
+]

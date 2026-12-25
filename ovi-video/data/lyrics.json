@@ -1,0 +1,218 @@
+{
+  "title": "Beep Beep, Ovi!",
+  "bpm": 120,
+  "fps": 24,
+  "duration": 60,
+  "lines": [
+    {
+      "section": "Intro",
+      "text": "Beep beep! Beep beep! Oh, hello!",
+      "start": 0.0,
+      "end": 2.0,
+      "singer": "car"
+    },
+    {
+      "section": "Intro",
+      "text": "I am Ovi! Here we go!",
+      "start": 2.0,
+      "end": 4.0,
+      "singer": "boy"
+    },
+    {
+      "section": "Verse 1",
+      "text": "Beep beep, blue car! One big beep!",
+      "start": 4.0,
+      "end": 6.0,
+      "singer": "boy"
+    },
+    {
+      "section": "Verse 1",
+      "text": "Wake up, Ovi! No more sleep!",
+      "start": 6.0,
+      "end": 8.0,
+      "singer": "car"
+    },
+    {
+      "section": "Verse 1",
+      "text": "Hands go up and clap clap clap!",
+      "start": 8.0,
+      "end": 10.0,
+      "singer": "boy"
+    },
+    {
+      "section": "Verse 1",
+      "text": "Time to play now, no more nap!",
+      "start": 10.0,
+      "end": 12.0,
+      "singer": "boy"
+    },
+    {
+      "section": "Chorus",
+      "text": "Beep beep, Ovi! Go go go!",
+      "start": 12.0,
+      "end": 14.0,
+      "singer": "all"
+    },
+    {
+      "section": "Chorus",
+      "text": "Fast fast fast, then slow slow slow!",
+      "start": 14.0,
+      "end": 16.0,
+      "singer": "all"
+    },
+    {
+      "section": "Chorus",
+      "text": "Beep beep, Ovi! Hey hey hey!",
+      "start": 16.0,
+      "end": 18.0,
+      "singer": "all"
+    },
+    {
+      "section": "Chorus",
+      "text": "Everybody, play play play!",
+      "start": 18.0,
+      "end": 20.0,
+      "singer": "all"
+    },
+    {
+      "section": "Verse 2",
+      "text": "Quack quack, yellow duck! Yoo hoo!",
+      "start": 20.0,
+      "end": 22.0,
+      "singer": "boy"
+    },
+    {
+      "section": "Verse 2",
+      "text": "May I please come play with you?",
+      "start": 22.0,
+      "end": 24.0,
+      "singer": "duck"
+    },
+    {
+      "section": "Verse 2",
+      "text": "Two feet jump now, jump jump jump!",
+      "start": 24.0,
+      "end": 26.0,
+      "singer": "boy"
+    },
+    {
+      "section": "Verse 2",
+      "text": "On our bottoms, bump bump bump!",
+      "start": 26.0,
+      "end": 28.0,
+      "singer": "all"
+    },
+    {
+      "section": "Chorus",
+      "text": "Beep beep, Ovi! Go go go!",
+      "start": 28.0,
+      "end": 30.0,
+      "singer": "all"
+    },
+    {
+      "section": "Chorus",
+      "text": "Fast fast fast, then slow slow slow!",
+      "start": 30.0,
+      "end": 32.0,
+      "singer": "all"
+    },
+    {
+      "section": "Chorus",
+      "text": "Beep beep, Ovi! Hey hey hey!",
+      "start": 32.0,
+      "end": 34.0,
+      "singer": "all"
+    },
+    {
+      "section": "Chorus",
+      "text": "Everybody, play play play!",
+      "start": 34.0,
+      "end": 36.0,
+      "singer": "all"
+    },
+    {
+      "section": "Verse 3",
+      "text": "Boing boing, bunny, soft and white!",
+      "start": 36.0,
+      "end": 38.0,
+      "singer": "boy"
+    },
+    {
+      "section": "Verse 3",
+      "text": "Sun is up and shining bright!",
+      "start": 38.0,
+      "end": 40.0,
+      "singer": "boy"
+    },
+    {
+      "section": "Verse 3",
+      "text": "Three times round now, spin spin spin!",
+      "start": 40.0,
+      "end": 42.0,
+      "singer": "boy"
+    },
+    {
+      "section": "Verse 3",
+      "text": "Big big smile and big big grin!",
+      "start": 42.0,
+      "end": 44.0,
+      "singer": "all"
+    },
+    {
+      "section": "Break",
+      "text": "One, two, three! One, two, three!",
+      "start": 44.0,
+      "end": 46.0,
+      "singer": "all"
+    },
+    {
+      "section": "Break",
+      "text": "Clap and jump and spin with me!",
+      "start": 46.0,
+      "end": 48.0,
+      "singer": "boy"
+    },
+    {
+      "section": "Final Chorus",
+      "text": "Beep beep, Ovi! Go go go!",
+      "start": 48.0,
+      "end": 50.0,
+      "singer": "all"
+    },
+    {
+      "section": "Final Chorus",
+      "text": "Fast fast fast, then slow slow slow!",
+      "start": 50.0,
+      "end": 52.0,
+      "singer": "all"
+    },
+    {
+      "section": "Final Chorus",
+      "text": "Beep beep, Ovi! Hey hey hey!",
+      "start": 52.0,
+      "end": 54.0,
+      "singer": "all"
+    },
+    {
+      "section": "Final Chorus",
+      "text": "Everybody, play play play!",
+      "start": 54.0,
+      "end": 56.0,
+      "singer": "all"
+    },
+    {
+      "section": "Outro",
+      "text": "Wave your hands now, wave bye bye!",
+      "start": 56.0,
+      "end": 58.0,
+      "singer": "boy"
+    },
+    {
+      "section": "Outro",
+      "text": "Beep beep, quack quack! Bye bye bye!",
+      "start": 58.0,
+      "end": 60.0,
+      "singer": "all"
+    }
+  ]
+}
