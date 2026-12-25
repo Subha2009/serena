@@ -5,6 +5,7 @@ A 60-second 3D sing-along for young children, built in Blender from Python.
 | File | What it is |
 |---|---|
 | `Ovi_character.blend` | Ovi on his own: rigged, with mouth, eye and brow controls (see the text block inside) |
+| `Ovi_song_all_scenes.blend` | All 18 animated scenes with the full cast (planned 120 BPM timing, no sound) |
 | `Ovi_Render_Colab.ipynb` | Upload to Google Colab, add the song, get the finished video |
 | `data/lyrics.md`, `data/lyrics.json` | Lyrics, Suno style prompt, timing |
 | `data/storyboard.md`, `data/shots.json` | 18-shot plan (`shots.json` drives the build) |
