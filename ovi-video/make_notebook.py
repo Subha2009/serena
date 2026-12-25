@@ -18,6 +18,8 @@ C.append(md("""# Beep Beep, Ovi! - render and edit on Colab
 2. Run the cells from top to bottom. Step 1 asks for Google Drive permission, step 2 asks for your Suno song.
 3. Look at the test pictures in step 5 before starting the long render in step 6.
 
+**Free Colab account:** keep 720p, keep this browser tab open and the computer awake while it renders. If Google says the GPU limit is reached, come back later (often the next day) and run all the cells again.
+
 Everything is saved in **Google Drive > Ovi_Video**. If Colab disconnects, just run all the cells again: finished frames are kept and the render continues."""))
 C.append(code("""#@title 1. Connect Google Drive and unpack the project
 import base64, io, os, zipfile, subprocess, sys, shutil, glob, json, hashlib
@@ -85,7 +87,7 @@ for i, l in enumerate(json.load(open(P + '/data/lyrics.json'))['lines']):
     print('%2d  %6.2f s  %s' % (i + 1, S['bars'][i], l['text']))
 print('Video length: %.1f s' % (S['bars'][30] - S['bars'][0]))"""))
 C.append(code("""#@title 5. Build the Blender scenes and show test pictures
-quality = "1080p" #@param ["720p", "1080p"]
+quality = "720p" #@param ["720p", "1080p"]
 RES = {'720p': '1280x720', '1080p': '1920x1080'}[quality]
 SPP = 48
 BL = '/content/bl/bin/python'
